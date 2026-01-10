@@ -2,7 +2,7 @@
 import './App.css'
 // React
 import StartScreen from './components/StartScreen'
-import Games from './components/games'
+import Games from './components/Games'
 import GameOver from './components/GameOver'
 // data
 import { WordsList } from "./data/words"
