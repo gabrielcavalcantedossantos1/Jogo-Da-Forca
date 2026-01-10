@@ -1,16 +1,93 @@
-# React + Vite
+🎮 Jogo da Forca
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de um Jogo da Forca desenvolvido em React, com foco em lógica de jogo, componentização e responsividade, incluindo tratamento para palavras longas no mobile.
 
-Currently, two official plugins are available:
+🌐 Deploy:
+https://jogo-da-forca-5doc.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📂 Repositório:
+https://github.com/gabrielcavalcantedossantos1/Jogo-Da-Forca
 
-## React Compiler
+📌 Sobre o projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este projeto foi criado como parte dos meus estudos em Front-end com React.
+Durante o desenvolvimento, surgiram desafios reais de layout e responsividade, principalmente ao lidar com palavras grandes, que quebravam o visual no mobile.
 
-## Expanding the ESLint configuration
+O objetivo foi resolver esses problemas mantendo:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+todas as letras em uma única linha
+
+sem quebra de layout
+
+sem scroll lateral
+
+mantendo o visual do jogo consistente
+
+🧠 Funcionalidades
+
+Sorteio aleatório de palavras
+
+Sistema de pontuação
+
+Dicas por categoria
+
+Controle de tentativas restantes
+
+Lista de letras já utilizadas
+
+Interface responsiva (desktop e mobile)
+
+Tratamento visual para palavras longas
+
+🛠️ Tecnologias utilizadas
+
+React
+
+JavaScript
+
+CSS
+
+Vite
+
+📱 Responsividade
+
+O layout foi ajustado para funcionar corretamente em diferentes tamanhos de tela, com atenção especial ao mobile.
+Para palavras longas, o tabuleiro se adapta visualmente sem quebrar linha ou comprometer a experiência do usuário.
+
+🚀 Como rodar o projeto localmente
+# Clone o repositório
+git clone https://github.com/gabrielcavalcantedossantos1/Jogo-Da-Forca.git
+
+# Entre na pasta do projeto
+cd Jogo-Da-Forca
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
+
+
+O projeto estará disponível em http://localhost:5173.
+
+📷 Preview
+
+O projeto conta com versão desktop e mobile, com layout adaptado para diferentes tamanhos de palavra.
+
+📚 Aprendizados
+
+Manipulação de estado no React
+
+Organização de componentes
+
+Tratamento de responsividade no CSS
+
+Resolução de problemas reais de layout
+
+Importância de testar em diferentes telas
+
+👤 Autor
+
+Gabriel Cavalcante dos Santos
+
+GitHub: https://github.com/gabrielcavalcantedossantos1
